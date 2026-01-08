@@ -1,0 +1,100 @@
+/* ตั้งค่าพื้นฐาน */
+body {
+    font-family: 'Sarabun', sans-serif; /* แนะนำให้หา Google Fonts มาใส่เพิ่มจะสวยขึ้น */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* ส่วนหัวด้านบน */
+.main-header {
+    background-color: #222; /* เปลี่ยนสีตามธีมที่คุณชอบ */
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* จัดกึ่งกลางเนื้อหา */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* รูปโปรไฟล์ */
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%; /* ทำให้รูปเป็นวงกลม */
+    display: block;
+    margin: 0 auto 20px;
+    border: 5px solid #222;
+}
+
+/* ส่วนเนื้อหา */
+h2 {
+    color: #222;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.8rem;
+}
+
+/* การ์ดเรื่องราว */
+.story-card {
+    background-color: #fff;
+    border-left: 5px solid #222; /* เส้นสีข้างซ้ายเพิ่มลูกเล่น */
+    margin-bottom: 20px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.2s; /* เอฟเฟกต์ตอนเอาเมาส์ชี้ */
+}
+
+.story-card:hover {
+    transform: translateX(10px); /* ขยับไปทางขวานิดนึงตอนชี้ */
+    background-color: #fff8f8;
+}
+
+.story-card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+/* styles.css */
+body {
+    /* แก้บรรทัดนี้จากเดิม Sarabun เป็น Kanit */
+    font-family: 'Kanit', sans-serif; 
+    
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* styles.css (เพิ่มต่อท้ายสุด) */
+
+/* คอนเทนเนอร์สำหรับรูปด้านล่าง จัดกึ่งกลาง */
+.bottom-image-container {
+    text-align: center;
+    margin: 30px auto; /* เว้นระยะห่างบนล่าง */
+    padding: 0 20px;
+}
+
+/* ตัวรูปภาพด้านล่าง */
+.closing-img {
+    max-width: 100%; /* รูปจะไม่ล้นจอ */
+    height: auto; /* รักษาอัตราส่วนรูป */
+    border-radius: 15px; /* ทำมุมมนให้รูปนิดหน่อย (ถ้าชอบ) */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* ใส่เงาให้ดูมีมิติ */
+}
